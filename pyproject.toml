@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbm-calculator"
+version = "1.0.0"
+description = "CBM / volumetric-weight calculator for freight shipments with a modern PySide6 GUI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "CBM Calculator contributors" }]
+keywords = ["cbm", "volumetric", "freight", "lcl", "air freight", "shipping", "pyside6", "qt6"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "PySide6>=6.6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/incredibleamir-dot/cbm-calculator"
+Repository = "https://github.com/incredibleamir-dot/cbm-calculator"
+Issues = "https://github.com/incredibleamir-dot/cbm-calculator/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+cbm-calculator = "cbm_calculator.gui:run"
+
+[tool.setuptools]
+packages = ["cbm_calculator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
